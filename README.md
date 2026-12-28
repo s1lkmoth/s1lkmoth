@@ -1,10 +1,10 @@
-# Hi, I'm Mariel Gianan 👋
+# Hi, I'm Mariel 👋
 
 ### IT Systems & Network Administrator
 
 IT professional with **8+ years of experience** supporting **200+ users** across multi-site environments. I administer Microsoft 365 and Active Directory, maintain secure networks, and build automations that make IT support more efficient.
 
-📍 Cavite, Philippines · Flexible with U.S. time zones · ✉️ [helloyelitworks@gmail.com](mailto:helloyelitworks@gmail.com)
+📍 Philippines · Flexible with U.S. time zones · ✉️ [helloyelitworks@gmail.com](mailto:helloyelitworks@gmail.com)
 
 ---
 
@@ -36,7 +36,7 @@ Generates a weekly operations report with ticket status, resolution rates, and i
 - **IT Systems & Network Administrator** — March 2020 – Present
 - **Amazon E-Commerce Analyst** — 2019 – 2020
 
-**Education:** Bachelor of Science in Information Technology, Cavite State University Silang
+**Education:** Bachelor of Science in Information Technology
 
 ---
 
