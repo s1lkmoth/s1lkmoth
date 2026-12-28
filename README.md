@@ -31,6 +31,19 @@ Generates a weekly operations report with ticket status, resolution rates, and i
 
 ---
 
+## 🧭 Frameworks I work by
+
+*Practiced in daily IT operations, not formally certified.*
+
+- **HIPAA** — Least-privilege access through Active Directory groups and Group Policy, with access removed when a role changes; remote access only through a FortiGate VPN; screen-sharing sessions only on request. Supported HIPAA-aligned access controls for healthcare BPO accounts, including logged support sessions.
+- **Six Sigma** — Define, measure, analyze, improve, control. Traced the cause of 17 password resets at one campaign in 10 days, fixed it at the source, and kept watching the log. Used the pattern across 32 recurring remote desktop issues at one site to prioritize a fix.
+- **ISO/IEC 20000 and ITIL** — IT service management. Built an automated intake workflow that gives every request a ticket ID, a category and an assignee; 93.5% of 464 requests were routed automatically.
+- **ISO/IEC 27001** — Information security management. Managed firewall rules, VPN access and account permissions with documented changes, and treated purchase and access decisions as auditable records.
+
+[See more on my portfolio](https://s1lkmoth.github.io/#frameworks)
+
+---
+
 ## 💼 Experience
 
 - **IT Systems & Network Administrator** — March 2020 – Present
