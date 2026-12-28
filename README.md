@@ -1,4 +1,4 @@
-# Hi, I'm Mariel 👋
+# Hi, I'm Yel 👋
 
 ### IT Systems & Network Administrator
 
