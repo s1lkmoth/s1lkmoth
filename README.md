@@ -1,16 +1,61 @@
-## Hi there 👋
+# Hi, I'm Mariel Gianan 👋
 
-<!--
-**s1lkmoth/s1lkmoth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### IT Systems & Network Administrator
 
-Here are some ideas to get you started:
+IT professional with **8+ years of experience** supporting **200+ users** across multi-site environments. I administer Microsoft 365 and Active Directory, maintain secure networks, and build automations that make IT support more efficient.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Cavite, Philippines · Flexible with U.S. time zones · ✉️ [mariel.gianan@yahoo.com](mailto:mariel.gianan@yahoo.com)
+
+---
+
+## 🚀 Featured Project
+
+### [IT Request Automation & Weekly Operations Report](https://github.com/s1lkmoth/it-request-automation)
+
+Automates multi-site IT ticket intake, technician assignment, and email notifications using Google Forms, Google Sheets, and Google Apps Script.
+Generates a weekly operations report with ticket status, resolution rates, and issue categories broken down by shift.
+
+**Google Apps Script** · **Google Sheets** · **Google Forms** · **GmailApp** · **LockService**
+
+---
+
+## 🛠️ Core Skills & Tech Stack
+
+| Area | Technologies |
+| --- | --- |
+| **Systems & Infrastructure** | Microsoft 365 (Exchange, Teams, SharePoint), Active Directory & Group Policy, Windows Administration |
+| **Networking & Security** | Fortinet FortiGate Firewalls, VPN & LAN/WAN |
+| **VoIP** | Five9, Convoso, GoToConnect |
+| **Remote Support** | RDP, AnyDesk, TeamViewer, UltraViewer |
+| **Automation & Data** | Google Apps Script, SQL/MySQL, Python, Power BI |
+
+---
+
+## 💼 Experience
+
+- **IT Systems & Network Administrator** — March 2020 – Present
+- **Amazon E-Commerce Analyst** — 2019 – 2020
+
+**Education:** Bachelor of Science in Information Technology, Cavite State University Silang
+
+---
+
+## 📜 Certifications
+
+- Cybersecurity (Beginner to Expert)
+- Intro to Cloud Computing (AWS)
+- Microsoft Power BI
+- SQL for Beginners (MySQL)
+- Accenture Python AI Certification
+- TESDA Data Analytics III
+
+## 🏆 Recognition
+
+- **Employee of the Year** — 2023
+- **Leadership Award** — 2024, 2025, 2026
+
+---
+
+## 📬 Contact
+
+Feel free to reach out at **[mariel.gianan@yahoo.com](mailto:mariel.gianan@yahoo.com)**.
