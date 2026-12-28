@@ -4,7 +4,7 @@
 
 IT professional with **8+ years of experience** supporting **200+ users** across multi-site environments. I administer Microsoft 365 and Active Directory, maintain secure networks, and build automations that make IT support more efficient.
 
-📍 Cavite, Philippines · Flexible with U.S. time zones · ✉️ [mariel.gianan@yahoo.com](mailto:mariel.gianan@yahoo.com)
+📍 Cavite, Philippines · Flexible with U.S. time zones · ✉️ [helloyelitworks@gmail.com](mailto:helloyelitworks@gmail.com)
 
 ---
 
@@ -58,4 +58,4 @@ Generates a weekly operations report with ticket status, resolution rates, and i
 
 ## 📬 Contact
 
-Feel free to reach out at **[mariel.gianan@yahoo.com](mailto:mariel.gianan@yahoo.com)**.
+Feel free to reach out at **[helloyelitworks@gmail.com](mailto:helloyelitworks@gmail.com)**.
