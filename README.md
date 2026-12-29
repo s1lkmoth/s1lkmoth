@@ -2,7 +2,7 @@
 
 ### IT Systems & Network Administrator
 
-IT professional with **8+ years of experience** supporting **200+ users** across multi-site environments. I administer Microsoft 365 and Active Directory, maintain secure networks, and build automations that make IT support more efficient.
+IT professional with **6+ years of experience** supporting **200+ users** across multi-site environments. I administer Microsoft 365 and Active Directory, maintain secure networks, and build automations that make IT support more efficient.
 
 📍 Philippines · Flexible with U.S. time zones · ✉️ [helloyelitworks@gmail.com](mailto:helloyelitworks@gmail.com)
 
@@ -28,6 +28,8 @@ Generates a weekly operations report with ticket status, resolution rates, and i
 | **VoIP** | Five9, Convoso, GoToConnect |
 | **Remote Support** | RDP, AnyDesk, TeamViewer, UltraViewer |
 | **Automation & Data** | Google Apps Script, SQL/MySQL, Python, Power BI |
+
+*Additional skill: Social Media Management (Facebook Pages, Buffer scheduling)*
 
 ---
 
